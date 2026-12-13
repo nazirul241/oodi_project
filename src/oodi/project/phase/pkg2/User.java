@@ -18,10 +18,18 @@ public abstract class User {
         this.password = password;
     }
 
-    public String getUserID() { return userID; }
-    public String getName() { return name; }
-    public String getPhoneNumber() { return phoneNumber; }
-    public String getEmail() { return email; }
+    public String getUserID() { 
+        return userID; 
+    }
+    public String getName() { 
+        return name; 
+    }
+    public String getPhoneNumber() { 
+        return phoneNumber; 
+    }
+    public String getEmail() { 
+        return email; 
+    }
 
     
     public void setName(String name) {
